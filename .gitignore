@@ -1,0 +1,6 @@
+*.csv
+!metrics.csv
+*.ipynb
+*.pkl
+__pycache__/
+.venv/
